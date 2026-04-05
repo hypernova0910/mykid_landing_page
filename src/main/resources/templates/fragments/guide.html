@@ -2,7 +2,7 @@
 <html lang="vi" xmlns:th="http://www.thymeleaf.org">
 <body>
 
-<section th:fragment="guide" class="section guide">
+<section th:fragment="guide" id="huong-dan" class="section guide">
     <div class="container">
         <div class="section-header">
             <span class="section-tag">Tài liệu</span>
@@ -10,38 +10,118 @@
             <p class="section-sub">Tài liệu hướng dẫn chi tiết giúp bạn sử dụng thiết bị và ứng dụng MyKiD dễ dàng</p>
         </div>
 
-        <div class="guide-cards">
-
-            <!-- ── Hướng dẫn sử dụng app ── -->
-            <div class="guide-card">
-                <div class="guide-icon"><i class="fas fa-mobile-alt"></i></div>
-                <h3>Hướng dẫn sử dụng app</h3>
-                <p>Hướng dẫn sử dụng đầy đủ các tính năng trên ứng dụng MyKiD PLUS dành cho cha mẹ.</p>
-                <div class="guide-actions">
-                    <a th:href="@{/docs/userguide.pdf}" href="/docs/userguide.pdf"
-                       target="_blank" rel="noopener noreferrer" class="guide-link">
-                        <i class="fas fa-file-pdf"></i> Tải PDF
-                    </a>
-                    <a href="https://youtu.be/_CgDe2OnrA0?si=6FYz4jLeJtuOZbPM"
-                       target="_blank" rel="noopener noreferrer" class="guide-link guide-link-video">
-                        <i class="fab fa-youtube"></i> Xem video
-                    </a>
-                </div>
-            </div>
-
-            <!-- ── Câu hỏi thường gặp ── -->
-            <div class="guide-card">
-                <div class="guide-icon"><i class="fas fa-question-circle"></i></div>
-                <h3>Câu hỏi thường gặp</h3>
-                <p>Giải đáp các thắc mắc phổ biến về sản phẩm, gói cước, bảo hành và ứng dụng MyKiD.</p>
-                <div class="guide-actions">
-                    <a href="#" class="guide-link">
-                        <i class="fas fa-arrow-right"></i> Xem ngay
-                    </a>
-                </div>
-            </div>
-
+        <!-- ── Tab navigation ── -->
+        <div class="guide-tabs" role="tablist">
+            <button class="guide-tab active" role="tab" data-tab="huong-dan"
+                    aria-selected="true" aria-controls="panel-huong-dan">
+                <i class="fas fa-mobile-alt"></i> Hướng dẫn sử dụng app
+            </button>
+            <button class="guide-tab" role="tab" data-tab="faq"
+                    aria-selected="false" aria-controls="panel-faq">
+                <i class="fas fa-question-circle"></i> Câu hỏi thường gặp
+            </button>
         </div>
+
+        <!-- ── Panel: Hướng dẫn ── -->
+        <div class="guide-panel active" id="panel-huong-dan" role="tabpanel">
+            <div class="guide-resources">
+                <a th:href="@{/docs/userguide.pdf}" href="/docs/userguide.pdf"
+                   target="_blank" rel="noopener noreferrer" class="guide-resource-card">
+                    <div class="guide-resource-icon icon-pdf">
+                        <i class="fas fa-file-pdf"></i>
+                    </div>
+                    <div class="guide-resource-info">
+                        <strong>Tài liệu hướng dẫn PDF</strong>
+                        <span>Hướng dẫn sử dụng đầy đủ các tính năng ứng dụng MyKiD PLUS dành cho cha mẹ</span>
+                    </div>
+                    <div class="guide-resource-action">
+                        <i class="fas fa-download"></i> Tải về
+                    </div>
+                </a>
+
+                <a href="https://youtu.be/_CgDe2OnrA0?si=6FYz4jLeJtuOZbPM"
+                   target="_blank" rel="noopener noreferrer" class="guide-resource-card">
+                    <div class="guide-resource-icon icon-video">
+                        <i class="fab fa-youtube"></i>
+                    </div>
+                    <div class="guide-resource-info">
+                        <strong>Video hướng dẫn</strong>
+                        <span>Xem video hướng dẫn sử dụng chi tiết từng bước trên YouTube</span>
+                    </div>
+                    <div class="guide-resource-action">
+                        <i class="fas fa-play"></i> Xem ngay
+                    </div>
+                </a>
+            </div>
+        </div>
+
+        <!-- ── Panel: FAQ ── -->
+        <div class="guide-panel" id="panel-faq" role="tabpanel">
+            <div class="faq-list">
+
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>Làm thế nào để kết nối đồng hồ với ứng dụng MyKiD PLUS?</span>
+                        <i class="fas fa-chevron-down faq-icon"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Tải ứng dụng MyKiD PLUS từ Google Play hoặc App Store, đăng nhập tài khoản, sau đó vào mục <strong>Thêm thiết bị</strong> và quét mã QR trên màn hình đồng hồ để ghép đôi.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>Đồng hồ MyKiD hỗ trợ SIM của nhà mạng nào?</span>
+                        <i class="fas fa-chevron-down faq-icon"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>MyKiD sử dụng SIM Viettel 4G (nano SIM). Thiết bị hoạt động tối ưu với các gói cước KIDMAX90, 6KIDMAX90 hoặc 12KIDMAX90 của Viettel.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>Pin đồng hồ sử dụng được bao lâu?</span>
+                        <i class="fas fa-chevron-down faq-icon"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Pin Li-ion 680mAh cho phép sử dụng liên tục khoảng <strong>2–3 ngày</strong> trong điều kiện bình thường (định vị mỗi 5 phút, 2–3 cuộc gọi mỗi ngày). Sạc đầy mất khoảng 1.5 giờ.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>Làm thế nào để thiết lập vùng an toàn cho bé?</span>
+                        <i class="fas fa-chevron-down faq-icon"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Mở ứng dụng MyKiD PLUS → chọn thiết bị → vào <strong>Vùng an toàn</strong> → nhấn <strong>Thêm vùng</strong>, chọn vị trí trên bản đồ và đặt bán kính. Bạn sẽ nhận thông báo ngay khi bé ra khỏi vùng.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>Đồng hồ có chống nước không? Bé có thể đeo khi bơi không?</span>
+                        <i class="fas fa-chevron-down faq-icon"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>MyKiD đạt chuẩn <strong>IP67</strong> – chịu được ngâm nước ở độ sâu 1m trong 30 phút. Đồng hồ phù hợp khi bé rửa tay, đi mưa nhưng <strong>không khuyến nghị</strong> đeo khi bơi lội hoặc lặn.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>Làm thế nào để khôi phục cài đặt gốc cho đồng hồ?</span>
+                        <i class="fas fa-chevron-down faq-icon"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Trên đồng hồ, vào <strong>Cài đặt → Khôi phục cài đặt gốc</strong> và xác nhận. Hoặc liên hệ tổng đài <strong>18008098</strong> để được hỗ trợ từ xa.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
     </div>
 </section>
 
