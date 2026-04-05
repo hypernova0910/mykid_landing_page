@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="vi" xmlns:th="http://www.thymeleaf.org">
+<body>
+
+<nav th:fragment="navbar-page(activePage)" class="navbar" id="navbar">
+    <div class="container nav-container">
+        <a href="/" class="navbar-brand">
+            <img th:src="@{/image/logo.png}" src="/image/logo.png" alt="MyKiD" class="navbar-logo">
+        </a>
+        <button class="hamburger" id="hamburger" aria-label="Mở menu">
+            <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="/#trang-chu">Trang chủ</a></li>
+            <li><a href="/#gioi-thieu">Giới thiệu</a></li>
+            <li><a href="/#tinh-nang">Tính năng</a></li>
+            <li><a href="/#thong-so">Thông số kỹ thuật</a></li>
+            <li><a href="/#goi-cuoc">Gói cước</a></li>
+            <li><a href="/#tai-ung-dung">Tải ứng dụng</a></li>
+            <li><a href="/nha-phat-trien" th:classappend="${activePage == 'developer'} ? 'active' : ''">Nhà phát triển</a></li>
+            <li><a href="/chinh-sach-bao-mat" th:classappend="${activePage == 'privacy'} ? 'active' : ''">Chính sách bảo mật</a></li>
+        </ul>
+    </div>
+</nav>
+
+</body>
+</html>

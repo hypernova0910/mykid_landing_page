@@ -1,0 +1,74 @@
+/* ================================================================
+   download.css – Tải ứng dụng section
+   ================================================================ */
+
+.download { background: var(--gray-50); }
+
+.download-layout {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 80px;
+    align-items: center;
+}
+
+.download-info .section-title { text-align: left; font-size: 2.4rem; margin: 10px 0 18px; }
+.download-info .section-title strong { color: var(--blue); }
+.download-info p {
+    color: var(--text-muted);
+    line-height: 1.72;
+    margin-bottom: 28px;
+    max-width: 440px;
+}
+
+.app-feat-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-bottom: 32px;
+}
+.app-feat-item {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    font-size: 0.87rem;
+    font-weight: 500;
+    color: var(--text);
+}
+.app-feat-item i { color: var(--blue); font-size: 0.95rem; }
+
+.store-buttons { display: flex; gap: 14px; flex-wrap: wrap; }
+
+.store-btn {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: #1C0008;
+    color: #fff;
+    padding: 12px 22px;
+    border-radius: var(--radius-sm);
+    transition: all var(--ease);
+}
+.store-btn:hover { background: #C40029; transform: translateY(-2px); box-shadow: var(--shadow); }
+.store-btn > i   { font-size: 1.8rem; }
+.store-label small  { display: block; font-size: 0.68rem; opacity: 0.72; line-height: 1.2; }
+.store-label strong { font-size: 0.95rem; line-height: 1.4; }
+
+/* ── App screenshot ─────────────────────────────────────────── */
+.app-screenshot {
+    width: 280px;
+    height: auto;
+    display: block;
+    filter: drop-shadow(0 24px 48px rgba(0,0,0,0.18));
+}
+
+/* ── Responsive ─────────────────────────────────────────────── */
+@media (max-width: 900px) {
+    .download-layout { grid-template-columns: 1fr; gap: 40px; }
+    .download-info .section-title { text-align: center; }
+    .download-info p { margin-left: auto; margin-right: auto; }
+    .store-buttons   { justify-content: center; }
+    .download-mockup { display: none; }
+}
+@media (max-width: 480px) {
+    .app-feat-grid { grid-template-columns: 1fr; }
+}

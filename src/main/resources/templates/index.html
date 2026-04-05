@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="vi" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/x-icon" href="image/logo.png">
+    <title>MyKiD – Đồng hồ thông minh trẻ em chính hãng Viettel</title>
+    
+    <meta name="description" content="MyKiD – Đồng hồ thông minh trẻ em duy nhất của Viettel. Định vị GPS, gọi video HD, kháng nước IP67, dành cho bé từ 5–12 tuổi.">
+
+    <!-- Fonts & Icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- Module CSS -->
+    <link rel="stylesheet" th:href="@{/css/base.css}">
+    <link rel="stylesheet" th:href="@{/css/navbar.css}">
+    <link rel="stylesheet" th:href="@{/css/hero.css}">
+    <link rel="stylesheet" th:href="@{/css/about.css}">
+    <link rel="stylesheet" th:href="@{/css/features.css}">
+    <link rel="stylesheet" th:href="@{/css/specs.css}">
+    <link rel="stylesheet" th:href="@{/css/pricing.css}">
+    <link rel="stylesheet" th:href="@{/css/download.css}">
+    <link rel="stylesheet" th:href="@{/css/gallery.css}">
+    <link rel="stylesheet" th:href="@{/css/guide.css}">
+    <link rel="stylesheet" th:href="@{/css/footer.css}">
+</head>
+<body>
+
+    <th:block th:replace="~{fragments/navbar    :: navbar}"></th:block>
+    <th:block th:replace="~{fragments/hero      :: hero}"></th:block>
+    <th:block th:replace="~{fragments/about     :: about}"></th:block>
+    <th:block th:replace="~{fragments/features  :: features}"></th:block>
+    <th:block th:replace="~{fragments/gallery   :: gallery}"></th:block>
+    <th:block th:replace="~{fragments/specs     :: specs}"></th:block>
+    <th:block th:replace="~{fragments/pricing   :: pricing}"></th:block>
+    <th:block th:replace="~{fragments/download  :: download}"></th:block>
+    <th:block th:replace="~{fragments/guide     :: guide}"></th:block>
+    <th:block th:replace="~{fragments/footer    :: footer}"></th:block>
+
+    <!-- Module JS -->
+    <script th:src="@{/js/gallery.js}"></script>
+    <script th:src="@{/js/pricing.js}"></script>
+    <script th:src="@{/js/navbar.js}"></script>
+    <script th:src="@{/js/hero.js}"></script>
+    <script th:src="@{/js/animations.js}"></script>
+    <script th:src="@{/js/scroll.js}"></script>
+
+</body>
+</html>

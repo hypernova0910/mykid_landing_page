@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="vi" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/x-icon" href="image/logo.png">
+    <title>Chính sách bảo mật – MyKiD</title>
+    <meta name="description" content="Chính sách bảo mật MyKiD – Viettel Telecom cam kết bảo vệ thông tin cá nhân và dữ liệu của trẻ em.">
+
+    <!-- Fonts & Icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <link rel="stylesheet" th:href="@{/css/base.css}">
+    <link rel="stylesheet" th:href="@{/css/navbar.css}">
+    <link rel="stylesheet" th:href="@{/css/privacy.css}">
+    <link rel="stylesheet" th:href="@{/css/page-layout.css}">
+    <link rel="stylesheet" th:href="@{/css/footer.css}">
+</head>
+<body>
+
+    <th:block th:replace="~{fragments/navbar-page :: navbar-page('privacy')}"></th:block>
+
+    <div class="page-hero">
+        <div class="container">
+            <span class="section-tag tag-light">Pháp lý</span>
+            <h1>Chính sách bảo mật</h1>
+            <p>Chúng tôi cam kết bảo vệ thông tin cá nhân và dữ liệu của trẻ em theo quy định pháp luật Việt Nam</p>
+        </div>
+    </div>
+
+    <th:block th:replace="~{fragments/privacy :: privacy}"></th:block>
+
+    <th:block th:replace="~{fragments/footer :: footer}"></th:block>
+
+    <script th:src="@{/js/navbar.js}"></script>
+    <script th:src="@{/js/scroll.js}"></script>
+
+</body>
+</html>

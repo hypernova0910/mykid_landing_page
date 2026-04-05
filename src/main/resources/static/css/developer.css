@@ -1,0 +1,54 @@
+/* ================================================================
+   developer.css – Chức năng nhà phát triển section
+   ================================================================ */
+
+.developer { background: var(--gray-50); }
+
+.dev-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+    margin-bottom: 40px;
+}
+
+.dev-card {
+    background: var(--white);
+    border: 2px solid transparent;
+    border-radius: var(--radius);
+    padding: 28px 22px;
+    text-align: center;
+    transition: all var(--ease);
+}
+.dev-card:hover { border-color: var(--blue); transform: translateY(-5px); box-shadow: var(--shadow); }
+
+.dev-icon {
+    width: 56px; height: 56px;
+    background: rgba(0,101,195,0.10);
+    border-radius: 14px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.3rem;
+    color: var(--blue);
+    margin: 0 auto 18px;
+}
+
+.dev-card h3 { font-size: 0.97rem; font-weight: 700; color: var(--navy); margin-bottom: 9px; }
+.dev-card p  { font-size: 0.855rem; color: var(--text-muted); line-height: 1.62; }
+
+/* CTA banner */
+.dev-cta-box {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    background: linear-gradient(135deg, #8B001A, #C40029);
+    border-radius: var(--radius);
+    padding: 32px 40px;
+    color: #fff;
+}
+.dev-cta-box h3 { font-size: 1.15rem; font-weight: 700; margin-bottom: 6px; }
+.dev-cta-box p  { font-size: 0.88rem; opacity: 0.78; }
+
+/* ── Responsive ─────────────────────────────────────────────── */
+@media (max-width: 1100px) { .dev-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 900px)  { .dev-cta-box { flex-direction: column; text-align: center; } }
+@media (max-width: 480px)  { .dev-grid { grid-template-columns: 1fr; } }

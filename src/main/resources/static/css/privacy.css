@@ -1,0 +1,41 @@
+/* ================================================================
+   privacy.css – Chính sách bảo mật section
+   ================================================================ */
+
+.privacy { background: var(--white); }
+
+.privacy-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+    margin-bottom: 32px;
+}
+
+.privacy-card {
+    background: var(--gray-50);
+    border-radius: var(--radius);
+    padding: 28px 22px;
+    text-align: center;
+    border: 1px solid var(--gray-200);
+}
+
+.priv-icon { font-size: 2rem; color: var(--blue); margin-bottom: 14px; }
+
+.privacy-card h3 { font-size: 0.95rem; font-weight: 700; color: var(--navy); margin-bottom: 10px; }
+.privacy-card p  { font-size: 0.845rem; color: var(--text-muted); line-height: 1.65; }
+
+.privacy-footer-note {
+    text-align: center;
+    color: var(--text-muted);
+    font-size: 0.88rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+.privacy-footer-note i { color: var(--red); }
+.privacy-footer-note a { color: var(--blue); font-weight: 600; text-decoration: underline; }
+
+/* ── Responsive ─────────────────────────────────────────────── */
+@media (max-width: 1100px) { .privacy-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 480px)  { .privacy-grid { grid-template-columns: 1fr; } }

@@ -1,0 +1,179 @@
+/* ================================================================
+   pricing.css – Gói cước section
+   ================================================================ */
+
+.pricing {
+    background: linear-gradient(140deg, #8B001A 0%, #C40029 55%, #EE0033 100%);
+    position: relative;
+    overflow: hidden;
+}
+
+.pricing-bg-shape {
+    position: absolute;
+    top: -40%; left: -20%;
+    width: 80%; height: 160%;
+    background: radial-gradient(ellipse, rgba(255,255,255,0.05) 0%, transparent 65%);
+    pointer-events: none;
+}
+
+/* ── Slider shell ───────────────────────────────────────────── */
+.pricing-slider {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.pricing-viewport {
+    flex: 1;
+    overflow: hidden;
+    border-radius: var(--radius);
+}
+
+.pricing-track {
+    display: flex;
+    transition: transform 0.45s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    will-change: transform;
+}
+
+/* ── Slide – chứa 3 cards ───────────────────────────────────── */
+.pricing-slide {
+    flex: 0 0 100%;
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 16px 2px 24px;   /* padding-bottom cho popular-card scale */
+    box-sizing: border-box;
+    align-items: start;
+}
+
+/* ── Cards ──────────────────────────────────────────────────── */
+.price-card {
+    background: rgba(255,255,255,0.10);
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(255,255,255,0.18);
+    border-radius: var(--radius);
+    padding: 32px 24px;
+    color: #fff;
+    transition: all var(--ease);
+    position: relative;
+    display: flex;
+    flex-direction: column;
+}
+.price-card:hover { background: rgba(255,255,255,0.18); transform: translateY(-7px); }
+
+
+.price-package-name {
+    font-size: 1.3rem;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+    margin-bottom: 6px;
+    text-align: center;
+}
+
+.price-duration {
+    font-size: 0.82rem;
+    opacity: 0.80;
+    text-align: center;
+    margin-bottom: 22px;
+}
+.price-duration strong { opacity: 1; font-weight: 700; }
+
+.price-perks {
+    flex: 1;
+    margin-bottom: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+.price-perks li {
+    font-size: 0.83rem;
+    display: flex; align-items: flex-start; gap: 8px;
+    opacity: 0.90;
+    line-height: 1.4;
+}
+.price-perks li i { color: #86efac; font-size: 0.72rem; flex-shrink: 0; margin-top: 3px; }
+
+.price-amount  { margin-top: auto; padding-top: 20px; text-align: center; }
+.price-label   { display: block; font-size: 0.75rem; opacity: 0.70; margin-bottom: 4px; }
+.price-num     { display: block; font-size: 1.8rem; font-weight: 800; }
+
+/* ── Navigation arrows ──────────────────────────────────────── */
+.pricing-arrow {
+    flex-shrink: 0;
+    width: 46px;
+    height: 46px;
+    background: rgba(255,255,255,0.15);
+    border: 1px solid rgba(255,255,255,0.35);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.95rem;
+    color: #fff;
+    cursor: pointer;
+    transition: all var(--ease);
+    z-index: 2;
+}
+.pricing-arrow:hover:not(:disabled) {
+    background: rgba(255,255,255,0.30);
+    border-color: rgba(255,255,255,0.70);
+    transform: scale(1.08);
+}
+.pricing-arrow:disabled {
+    opacity: 0.25;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* ── Dot indicators ─────────────────────────────────────────── */
+.pricing-dots {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    margin-top: 8px;
+    min-height: 12px;
+}
+
+.pricing-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.35);
+    cursor: pointer;
+    border: none;
+    padding: 0;
+    transition: all 0.3s ease;
+}
+.pricing-dot.active {
+    background: #fff;
+    width: 26px;
+    border-radius: 4px;
+}
+
+/* ── Note ───────────────────────────────────────────────────── */
+.pricing-note {
+    text-align: center;
+    color: rgba(255,255,255,0.70);
+    font-size: 0.82rem;
+    margin-top: 28px;
+    position: relative;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+}
+.pricing-note strong { color: rgba(255,255,255,0.92); }
+
+/* ── Responsive ─────────────────────────────────────────────── */
+@media (max-width: 900px) {
+    .pricing-slide { grid-template-columns: 1fr; gap: 16px; }
+    .pricing-arrow { width: 36px; height: 36px; font-size: 0.8rem; }
+}
+@media (max-width: 480px) {
+    .pricing-slider { gap: 10px; }
+    .pricing-arrow  { width: 32px; height: 32px; font-size: 0.75rem; }
+}

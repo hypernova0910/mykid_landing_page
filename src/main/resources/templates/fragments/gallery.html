@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="vi" xmlns:th="http://www.thymeleaf.org">
+<body>
+
+<section th:fragment="gallery" class="section gallery">
+    <div class="container">
+        <div class="section-header">
+            <span class="section-tag">Truyền thông</span>
+            <h2 class="section-title">Video – Hình ảnh</h2>
+            <p class="section-sub">Khám phá MyKiD qua các video và hình ảnh thực tế</p>
+        </div>
+
+        <div class="gallery-slider" id="gallerySlider">
+            <button class="gallery-arrow arrow-prev" id="galleryPrev" aria-label="Slide trước">
+                <i class="fas fa-chevron-left"></i>
+            </button>
+
+            <div class="gallery-viewport">
+                <div class="gallery-track" id="galleryTrack">
+
+                    <!-- ── Video 1 ── -->
+                    <div class="gallery-item">
+                        <div class="gallery-video">
+                            <iframe
+                                src="https://www.youtube.com/embed/b0fchAlQwOY"
+                                title="MyKiD – Đồng hồ thông minh trẻ em"
+                                frameborder="0"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                referrerpolicy="strict-origin-when-cross-origin"
+                                allowfullscreen>
+                            </iframe>
+                        </div>
+                        <p class="gallery-caption"><i class="fab fa-youtube"></i> MyKiD – Đồng hồ thông minh trẻ em</p>
+                    </div>
+
+                    <!-- ── Thêm video / ảnh tiếp theo tại đây ── -->
+
+                </div>
+            </div>
+
+            <button class="gallery-arrow arrow-next" id="galleryNext" aria-label="Slide tiếp">
+                <i class="fas fa-chevron-right"></i>
+            </button>
+        </div>
+
+        <div class="gallery-dots" id="galleryDots"></div>
+    </div>
+</section>
+
+</body>
+</html>

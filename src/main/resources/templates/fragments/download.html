@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="vi" xmlns:th="http://www.thymeleaf.org">
+<body>
+
+<section th:fragment="download" id="tai-ung-dung" class="section download">
+    <div class="container">
+        <div class="download-layout">
+            <div class="download-info">
+                <span class="section-tag">Ứng dụng</span>
+                <h2 class="section-title">Tải ứng dụng<br><strong>MyKiD 2.0</strong></h2>
+                <p>Quản lý đồng hồ MyKiD của con hoàn toàn từ điện thoại. Theo dõi vị trí,
+                    lịch sử di chuyển, cài đặt danh bạ và nhận thông báo khẩn cấp tức thì.</p>
+                <div class="app-feat-grid">
+                    <div class="app-feat-item"><i class="fas fa-map-marked-alt"></i><span>Định vị theo thời gian thực</span></div>
+                    <div class="app-feat-item"><i class="fas fa-history"></i><span>Lịch sử di chuyển</span></div>
+                    <div class="app-feat-item"><i class="fas fa-video"></i><span>Video call</span></div>
+                    <div class="app-feat-item"><i class="fas fa-message"></i><span>Nhắn tin</span></div>
+                    <div class="app-feat-item"><i class="fas fa-shield-alt"></i><span>Vùng an toàn</span></div>
+                    <div class="app-feat-item"><i class="fas fa-address-book"></i><span>Quản lý danh bạ</span></div>
+
+                </div>
+                <div class="store-buttons">
+                    <a href="https://play.google.com/store/apps/details?id=com.viettel.mykidv2" target="_blank" rel="noopener noreferrer" class="store-btn">
+                        <i class="fab fa-google-play"></i>
+                        <div class="store-label">
+                            <small>Tải trên</small>
+                            <strong>Google Play</strong>
+                        </div>
+                    </a>
+                    <a href="https://apps.apple.com/sg/app/mykid-2-0/id6503053350" target="_blank" rel="noopener noreferrer" class="store-btn">
+                        <i class="fab fa-apple"></i>
+                        <div class="store-label">
+                            <small>Tải trên</small>
+                            <strong>App Store</strong>
+                        </div>
+                    </a>
+                </div>
+            </div>
+
+            <div class="download-mockup">
+                <img th:src="@{/image/app-mykid.png}" src="/image/app-mykid.png"
+                     alt="Ứng dụng MyKiD PLUS" class="app-screenshot">
+            </div>
+        </div>
+    </div>
+</section>
+
+</body>
+</html>

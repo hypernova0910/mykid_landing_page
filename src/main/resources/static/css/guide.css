@@ -1,0 +1,68 @@
+/* ================================================================
+   guide.css – Hướng dẫn sử dụng section
+   ================================================================ */
+
+.guide { background: var(--white); }
+
+.guide-cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 28px;
+    max-width: 860px;
+    margin: 0 auto;
+}
+
+.guide-card {
+    background: var(--gray-50);
+    border: 1px solid var(--gray-200);
+    border-radius: var(--radius);
+    padding: 36px 32px;
+    transition: all var(--ease);
+    display: flex;
+    flex-direction: column;
+}
+.guide-card:hover {
+    background: var(--white);
+    box-shadow: var(--shadow);
+    border-color: var(--blue);
+    transform: translateY(-4px);
+}
+
+.guide-icon {
+    width: 54px; height: 54px;
+    background: rgba(0,101,195,0.10);
+    border-radius: 14px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.25rem;
+    color: var(--blue);
+    margin-bottom: 18px;
+}
+
+.guide-card h3 { font-size: 1.05rem; font-weight: 700; color: var(--navy); margin-bottom: 10px; }
+.guide-card p  { font-size: 0.875rem; color: var(--text-muted); line-height: 1.65; margin-bottom: 24px; flex: 1; }
+
+.guide-actions {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.guide-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: var(--blue);
+    transition: gap var(--ease);
+}
+.guide-link:hover { gap: 11px; }
+
+.guide-link-video { color: #c4302b; }
+.guide-link-video:hover { color: #a02020; }
+
+/* ── Responsive ─────────────────────────────────────────────── */
+@media (max-width: 600px) {
+    .guide-cards { grid-template-columns: 1fr; }
+    .guide-card  { padding: 28px 22px; }
+}

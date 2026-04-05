@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="vi" xmlns:th="http://www.thymeleaf.org">
+<body>
+
+<section th:fragment="hero" id="trang-chu" class="hero">
+    <div class="hero-bg-circles">
+        <div class="circle c1"></div>
+        <div class="circle c2"></div>
+        <div class="circle c3"></div>
+    </div>
+    <div class="container">
+        <div class="hero-content">
+            <div class="hero-text">
+                <span class="hero-badge">
+                    <i class="fas fa-shield-alt"></i> Sản phẩm chính hãng Viettel Telecom
+                </span>
+                <h1>Đồng hồ thông minh<br><span>dành cho bé yêu</span></h1>
+                <p class="hero-desc">
+                    MyKiD kết nối an toàn, bảo vệ con 24/7. Định vị chính xác, gọi video HD
+                    và hàng loạt tính năng thông minh dành riêng cho trẻ từ 5–12 tuổi.
+                </p>
+                <div class="hero-actions">
+                    <a href="#goi-cuoc" class="btn btn-primary"><i class="fas fa-shopping-cart"></i> Mua ngay</a>
+                    <a href="#gioi-thieu" class="btn btn-outline"><i class="fas fa-play-circle"></i> Tìm hiểu thêm</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <strong>100K+</strong>
+                        <span>Người dùng tin tưởng</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat">
+                        <strong>IP67</strong>
+                        <span>Kháng nước chuẩn</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat">
+                        <strong>5 ngày</strong>
+                        <span>Thời gian chờ pin</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="watch-wrapper">
+                    <div class="watch-glow"></div>
+                    <div class="watch-mockup">
+                        <div class="watch-btn-side"></div>
+                        <div class="watch-screen">
+                            <div class="watch-status-bar">
+                                <i class="fas fa-signal"></i>
+                                <i class="fas fa-battery-three-quarters"></i>
+                            </div>
+                            <div class="watch-time" id="watchTime">09:41</div>
+                            <div class="watch-date" id="watchDate">Thứ Bảy, 5/4</div>
+                            <div class="watch-divider"></div>
+                            <div class="watch-app-row">
+                                <div class="watch-app"><i class="fas fa-phone-alt"></i></div>
+                                <div class="watch-app"><i class="fas fa-map-marker-alt"></i></div>
+                                <div class="watch-app"><i class="fas fa-camera"></i></div>
+                            </div>
+                            <div class="watch-sos">
+                                <button class="sos-btn">SOS</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="watch-orbit">
+                        <div class="orbit-item item-gps"><i class="fas fa-map-marker-alt"></i><span>GPS</span></div>
+                        <div class="orbit-item item-call"><i class="fas fa-video"></i><span>Video</span></div>
+                        <div class="orbit-item item-wifi"><i class="fas fa-wifi"></i><span>WiFi</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="hero-wave">
+        <svg viewBox="0 0 1440 80" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M0,40 C240,80 480,0 720,40 C960,80 1200,0 1440,40 L1440,80 L0,80 Z" fill="#ffffff"/>
+        </svg>
+    </div>
+</section>
+
+</body>
+</html>

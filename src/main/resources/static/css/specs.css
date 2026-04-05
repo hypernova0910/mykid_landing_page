@@ -1,0 +1,88 @@
+/* ================================================================
+   specs.css – Thông số kỹ thuật section
+   ================================================================ */
+
+.specs { background: var(--white); }
+
+.specs-cards {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+    max-width: 860px;
+    margin: 0 auto;
+}
+
+.specs-card {
+    border: 2px solid var(--gray-200);
+    border-radius: var(--radius);
+    padding: 36px 32px;
+    text-align: center;
+    transition: box-shadow var(--ease);
+    position: relative;
+}
+.specs-card:hover { box-shadow: var(--shadow-lg); }
+
+.featured-card {
+    border-color: var(--blue);
+    box-shadow: 0 0 0 1px var(--blue), var(--shadow);
+}
+
+.specs-badge-top {
+    position: absolute;
+    top: -14px; left: 50%;
+    transform: translateX(-50%);
+    background: var(--blue);
+    color: #fff;
+    font-size: 0.72rem;
+    font-weight: 700;
+    padding: 4px 18px;
+    border-radius: 20px;
+    white-space: nowrap;
+}
+
+.specs-top { margin-bottom: 28px; }
+
+.specs-watch-icon {
+    width: 58px; height: 58px;
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.35rem;
+    margin: 0 auto 14px;
+}
+.icon-blue { background: rgba(0,101,195,0.10); color: var(--blue); }
+.icon-red  { background: rgba(238,0,51,0.10);  color: var(--red);  }
+
+.specs-card h3    { font-size: 1.3rem; font-weight: 800; color: var(--navy); margin-bottom: 6px; }
+.specs-tagline    { font-size: 0.82rem; color: var(--text-muted); margin-bottom: 8px; }
+.specs-price      { font-size: 0.88rem; color: var(--text-muted); }
+.specs-price strong { color: var(--red); font-size: 1.05rem; }
+
+.spec-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    margin-bottom: 26px;
+}
+.spec-table tr           { border-bottom: 1px solid var(--gray-100); }
+.spec-table tr:last-child { border-bottom: none; }
+.spec-table td { padding: 9px 4px; font-size: 0.845rem; line-height: 1.4; }
+.spec-table td:first-child { color: var(--text-muted); width: 46%; font-weight: 500; }
+.spec-table td:last-child  { color: var(--text); font-weight: 500; }
+
+/* Giá trị in đậm (bold) theo ảnh */
+.spec-table td strong { color: var(--text); font-weight: 700; }
+
+/* Alternating rows – giống thiết kế gốc */
+.spec-table tr:nth-child(even) td { background: var(--gray-50); }
+.spec-table tr:nth-child(odd)  td { background: var(--white);   }
+
+/* Tính năng rung – Có / Không */
+.spec-yes { color: #16a34a !important; font-weight: 700 !important; }
+.spec-no  { color: var(--text-muted)  !important; }
+
+.specs-btn { width: 100%; justify-content: center; }
+
+/* ── Responsive ─────────────────────────────────────────────── */
+@media (max-width: 900px) {
+    .specs-cards { grid-template-columns: 1fr; max-width: 440px; }
+}

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="vi" xmlns:th="http://www.thymeleaf.org">
+<body>
+
+<th:block th:fragment="footer">
+
+<footer class="footer">
+    <div class="container">
+        <div class="footer-cols">
+            <div class="footer-about">
+                <a href="#trang-chu" class="footer-logo">
+                    <img th:src="@{/image/logo.png}" src="/image/logo.png" alt="MyKiD" class="footer-logo-img">
+                </a>
+                <p>Đồng hồ thông minh trẻ em chính hãng Viettel Telecom. Bảo vệ và kết nối con yêu an toàn, mọi lúc mọi nơi.</p>
+                <div class="hotline-box">
+                    <div class="hotline-icon"><i class="fas fa-phone-alt"></i></div>
+                    <div>
+                        <span class="hotline-label">Tổng đài hỗ trợ (miễn phí)</span>
+                        <strong class="hotline-num">18008098</strong>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h4>Liên kết nhanh</h4>
+                <ul>
+                    <li><a href="#trang-chu">Trang chủ</a></li>
+                    <li><a href="#gioi-thieu">Giới thiệu</a></li>
+                    <li><a href="#tinh-nang">Tính năng</a></li>
+                    <li><a href="#thong-so">Thông số kỹ thuật</a></li>
+                    <li><a href="#goi-cuoc">Gói cước</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Hỗ trợ</h4>
+                <ul>
+                    <li><a href="#tai-ung-dung">Tải ứng dụng</a></li>
+                    <li><a href="#">Hướng dẫn sử dụng</a></li>
+                    <li><a href="/nha-phat-trien">Nhà phát triển</a></li>
+                    <li><a href="/chinh-sach-bao-mat">Chính sách bảo mật</a></li>
+                    <li><a href="#">Điểm bán hàng Viettel</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Theo dõi chúng tôi</h4>
+                <div class="social-row">
+                    <a href="#" class="social-icon" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="social-icon" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    <a href="#" class="social-icon" aria-label="Zalo"><i class="fas fa-comment-dots"></i></a>
+                    <a href="#" class="social-icon" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                </div>
+                <h4 style="margin-top:20px">Tải ứng dụng</h4>
+                <div class="footer-store-links">
+                    <a href="https://play.google.com/store/apps/details?id=com.viettel.mykidv2" class="footer-store-btn" target="_blank" rel="noopener noreferrer"><i class="fab fa-google-play"></i> Google Play</a>
+                    <a href="https://apps.apple.com/sg/app/mykid-2-0/id6503053350" class="footer-store-btn" target="_blank" rel="noopener noreferrer"><i class="fab fa-apple"></i> App Store</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer-bottom-bar">
+        <div class="container footer-bottom-inner">
+            <p>© 2024 Viettel Telecom. Bản quyền thuộc về <strong>MyKiD</strong>.
+                Sản phẩm của Tập đoàn Công nghiệp – Viễn thông Quân đội Viettel.</p>
+            <div class="footer-bottom-links">
+                <a href="/chinh-sach-bao-mat">Chính sách bảo mật</a>
+                <a href="#">Điều khoản sử dụng</a>
+                <a href="#">Sitemap</a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<a href="#trang-chu" class="back-to-top" id="backToTop" aria-label="Về đầu trang">
+    <i class="fas fa-chevron-up"></i>
+</a>
+
+</th:block>
+
+</body>
+</html>

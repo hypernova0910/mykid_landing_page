@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="vi" xmlns:th="http://www.thymeleaf.org">
+<body>
+
+<section th:fragment="guide" class="section guide">
+    <div class="container">
+        <div class="section-header">
+            <span class="section-tag">Tài liệu</span>
+            <h2 class="section-title">Hướng dẫn sử dụng</h2>
+            <p class="section-sub">Tài liệu hướng dẫn chi tiết giúp bạn sử dụng thiết bị và ứng dụng MyKiD dễ dàng</p>
+        </div>
+
+        <div class="guide-cards">
+
+            <!-- ── Hướng dẫn sử dụng app ── -->
+            <div class="guide-card">
+                <div class="guide-icon"><i class="fas fa-mobile-alt"></i></div>
+                <h3>Hướng dẫn sử dụng app</h3>
+                <p>Hướng dẫn sử dụng đầy đủ các tính năng trên ứng dụng MyKiD PLUS dành cho cha mẹ.</p>
+                <div class="guide-actions">
+                    <a th:href="@{/docs/userguide.pdf}" href="/docs/userguide.pdf"
+                       target="_blank" rel="noopener noreferrer" class="guide-link">
+                        <i class="fas fa-file-pdf"></i> Tải PDF
+                    </a>
+                    <a href="https://youtu.be/_CgDe2OnrA0?si=6FYz4jLeJtuOZbPM"
+                       target="_blank" rel="noopener noreferrer" class="guide-link guide-link-video">
+                        <i class="fab fa-youtube"></i> Xem video
+                    </a>
+                </div>
+            </div>
+
+            <!-- ── Câu hỏi thường gặp ── -->
+            <div class="guide-card">
+                <div class="guide-icon"><i class="fas fa-question-circle"></i></div>
+                <h3>Câu hỏi thường gặp</h3>
+                <p>Giải đáp các thắc mắc phổ biến về sản phẩm, gói cước, bảo hành và ứng dụng MyKiD.</p>
+                <div class="guide-actions">
+                    <a href="#" class="guide-link">
+                        <i class="fas fa-arrow-right"></i> Xem ngay
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+</body>
+</html>

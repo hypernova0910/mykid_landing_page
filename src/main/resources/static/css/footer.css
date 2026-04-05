@@ -1,0 +1,126 @@
+/* ================================================================
+   footer.css – Footer + Back-to-top button
+   ================================================================ */
+
+.footer {
+    background: #1C0008;
+    color: rgba(255,255,255,0.80);
+}
+
+.footer-cols {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1.5fr;
+    gap: 48px;
+    padding: 64px 0 56px;
+    border-bottom: 1px solid rgba(255,255,255,0.10);
+}
+
+/* Brand column */
+.footer-logo { display: inline-block; margin-bottom: 14px; }
+.footer-logo-img { height: 44px; width: auto; display: block; }
+.footer-about p {
+    font-size: 0.875rem;
+    line-height: 1.72;
+    color: rgba(255,255,255,0.62);
+    margin-bottom: 20px;
+}
+
+.hotline-box { display: flex; align-items: center; gap: 12px; }
+.hotline-icon {
+    width: 40px; height: 40px;
+    background: rgba(238,0,51,0.25);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    color: #fc8181;
+    font-size: 0.95rem;
+    flex-shrink: 0;
+}
+.hotline-label { display: block; font-size: 0.72rem; color: rgba(255,255,255,0.55); margin-bottom: 3px; }
+.hotline-num   { font-size: 1.15rem; font-weight: 700; color: #fff; }
+
+/* Link columns */
+.footer-col h4 {
+    font-size: 0.82rem;
+    font-weight: 700;
+    color: #fff;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 18px;
+}
+.footer-col ul { display: flex; flex-direction: column; gap: 10px; }
+.footer-col a  { font-size: 0.875rem; color: rgba(255,255,255,0.62); transition: color var(--ease); }
+.footer-col a:hover { color: #fff; }
+
+/* Social */
+.social-row { display: flex; gap: 10px; margin-bottom: 20px; }
+.social-icon {
+    width: 36px; height: 36px;
+    background: rgba(255,255,255,0.09);
+    border-radius: 8px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 0.88rem;
+    color: rgba(255,255,255,0.80);
+    transition: background var(--ease), color var(--ease);
+}
+.social-icon:hover { background: var(--red); color: #fff; }
+
+/* App store mini buttons */
+.footer-store-links { display: flex; flex-direction: column; gap: 8px; }
+.footer-store-btn {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(255,255,255,0.09);
+    color: rgba(255,255,255,0.80);
+    padding: 8px 14px;
+    border-radius: 6px;
+    font-size: 0.80rem;
+    font-weight: 500;
+    transition: background var(--ease), color var(--ease);
+}
+.footer-store-btn:hover { background: rgba(255,255,255,0.20); color: #fff; }
+
+/* Bottom bar */
+.footer-bottom-bar { background: rgba(0,0,0,0.20); }
+.footer-bottom-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 18px 0;
+}
+.footer-bottom-bar p        { font-size: 0.78rem; color: rgba(255,255,255,0.42); }
+.footer-bottom-bar strong   { color: rgba(255,255,255,0.65); }
+.footer-bottom-links        { display: flex; gap: 20px; flex-shrink: 0; }
+.footer-bottom-links a      { font-size: 0.76rem; color: rgba(255,255,255,0.42); transition: color var(--ease); }
+.footer-bottom-links a:hover { color: rgba(255,255,255,0.85); }
+
+/* ── Back-to-top ────────────────────────────────────────────── */
+.back-to-top {
+    position: fixed;
+    bottom: 28px; right: 28px;
+    width: 42px; height: 42px;
+    background: var(--blue);
+    color: #fff;
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 0.88rem;
+    box-shadow: var(--shadow);
+    opacity: 0;
+    pointer-events: none;
+    transform: translateY(12px);
+    transition: opacity var(--ease), transform var(--ease);
+    z-index: 999;
+}
+.back-to-top.visible { opacity: 1; pointer-events: auto; transform: translateY(0); }
+.back-to-top:hover   { background: #8B001A; }
+
+/* ── Responsive ─────────────────────────────────────────────── */
+@media (max-width: 1100px) {
+    .footer-cols { grid-template-columns: 1fr 1fr; gap: 32px; }
+}
+@media (max-width: 768px) {
+    .footer-cols { grid-template-columns: 1fr; gap: 28px; padding: 40px 0 32px; }
+    .footer-bottom-inner { flex-direction: column; text-align: center; }
+    .footer-bottom-links { gap: 14px; }
+}
