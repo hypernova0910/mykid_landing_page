@@ -1,0 +1,262 @@
+{
+  "data": [
+    {
+      "id": {
+        "entityType": "QUESTIONS",
+        "id": "f06b4640-88ac-11f0-baea-9999be33ff2f"
+      },
+      "createdTime": 1756893679780,
+      "tenantId": null,
+      "topicId": "07402a4a-db59-4e6d-a103-5e9ea38e5ee3",
+      "topicName": "Các sự cố ngoại tuyến của thiết bị",
+      "question": "Mã QR kết nối của trên đồng hồ không hiển thị?",
+      "answerContent": "1. <span lang=\"VI\" style=\"font-size: 12.5pt; line-height: 107%; font-family: 'Times New Roman',serif; mso-ascii-theme-font: major-latin; mso-fareast-font-family: Arial; mso-fareast-theme-font: minor-latin; mso-hansi-theme-font: major-latin; mso-bidi-theme-font: major-latin; mso-ansi-language: VI; mso-fareast-language: EN-US; mso-bidi-language: AR-SA;\">Kiểm tra thẻ SIM của đồng hồ có dịch vụ mạng hay không?, Tham khảo ý kiến nhà mạng.<br />2. </span><span lang=\"VI\" style=\"font-size: 12.5pt; line-height: 107%; font-family: 'Times New Roman',serif; mso-ascii-theme-font: major-latin; mso-fareast-font-family: Arial; mso-fareast-theme-font: minor-latin; mso-hansi-theme-font: major-latin; mso-bidi-theme-font: major-latin; mso-ansi-language: VI; mso-fareast-language: EN-US; mso-bidi-language: AR-SA;\">Khởi động lại đồng hồ.</span>",
+      "isDelete": 0,
+      "status": 1,
+      "questionNumber": 6,
+      "createdTime2": 1756893679780,
+      "type": null
+    },
+    {
+      "id": {
+        "entityType": "QUESTIONS",
+        "id": "7c313f00-88ac-11f0-8714-59ed7c88518b"
+      },
+      "createdTime": 1756893484784,
+      "tenantId": null,
+      "topicId": "75ee5c3b-47f6-42f9-bfbf-ad16143f95f0",
+      "topicName": "Cuộc gọi",
+      "question": "Tại sao đồng hồ vào được internet nhưng không thực hiện được cuộc gọi?",
+      "answerContent": "1. <span lang=\"VI\" style=\"font-size: 12.5pt; line-height: 107%; font-family: 'Times New Roman',serif; mso-ascii-theme-font: major-latin; mso-fareast-font-family: Arial; mso-fareast-theme-font: minor-latin; mso-hansi-theme-font: major-latin; mso-bidi-theme-font: major-latin; mso-ansi-language: VI; mso-fareast-language: EN-US; mso-bidi-language: AR-SA;\">Vui lòng kiểm tra thẻ SIM có hỗ trợ dịch vụ cuộc gọi thoại hay không, dịch vụ VOLTE có được kích hoạt hay không.<br />2. </span><span lang=\"VI\" style=\"font-size: 12.5pt; line-height: 107%; font-family: 'Times New Roman',serif; mso-ascii-theme-font: major-latin; mso-fareast-font-family: Arial; mso-fareast-theme-font: minor-latin; mso-hansi-theme-font: major-latin; mso-bidi-theme-font: major-latin; mso-ansi-language: VI; mso-fareast-language: EN-US; mso-bidi-language: AR-SA;\">Vui lòng kiểm tra trạng thái thẻ SIM của đặt (đặt vào điện thoại di động, xem điện thoại di động có thể truy cập Internet và thực hiện cuộc gọi hay không).</span>",
+      "isDelete": 0,
+      "status": 1,
+      "questionNumber": 4,
+      "createdTime2": 1756893484784,
+      "type": null
+    },
+    {
+      "id": {
+        "entityType": "QUESTIONS",
+        "id": "67164d80-88ad-11f0-9711-a95856016907"
+      },
+      "createdTime": 1756893878872,
+      "tenantId": null,
+      "topicId": "75ee5c3b-47f6-42f9-bfbf-ad16143f95f0",
+      "topicName": "Cuộc gọi",
+      "question": "Có thể gọi Video call cho các số khác ngoài danh bạ trên đồng hồ không?",
+      "answerContent": "<span lang=\"VI\" style=\"font-size: 12.5pt; line-height: 107%; font-family: 'Times New Roman',serif; mso-ascii-theme-font: major-latin; mso-fareast-font-family: Arial; mso-fareast-theme-font: minor-latin; mso-hansi-theme-font: major-latin; mso-bidi-theme-font: major-latin; mso-ansi-language: VI; mso-fareast-language: EN-US; mso-bidi-language: AR-SA;\">Đồng hồ chỉ có thể goi video call tới các số điện thoại tài khoản chính và tài khoản phụ đã tải ứng dụng MyKID 2.0 và kết nối với đồng hồ.</span>",
+      "isDelete": 0,
+      "status": 1,
+      "questionNumber": 5,
+      "createdTime2": 1756893878872,
+      "type": null
+    },
+    {
+      "id": {
+        "entityType": "QUESTIONS",
+        "id": "39672540-6125-11ef-a190-f5d93fbd3189"
+      },
+      "createdTime": 1724399797652,
+      "tenantId": null,
+      "topicId": "c2a6462d-a2c3-478e-b040-4d6375fda119",
+      "topicName": "SIM",
+      "question": "Thẻ SIM sử dụng trên đồng hồ?",
+      "answerContent": "<span lang=\"VI\" style=\"font-size: 12.5pt; line-height: 107%; font-family: 'Times New Roman',serif; mso-ascii-theme-font: major-latin; mso-fareast-font-family: Arial; mso-fareast-theme-font: minor-latin; mso-hansi-theme-font: major-latin; mso-bidi-theme-font: major-latin; mso-ansi-language: VI; mso-fareast-language: EN-US; mso-bidi-language: AR-SA;\">1. Đồng hồ hỗ trợ thẻ SIM NANO và đăng ký các gói cước KIDMAX.<br /></span><span lang=\"VI\" style=\"font-size: 12.5pt; line-height: 107%; font-family: 'Times New Roman',serif; mso-ascii-theme-font: major-latin; mso-fareast-font-family: Arial; mso-fareast-theme-font: minor-latin; mso-hansi-theme-font: major-latin; mso-bidi-theme-font: major-latin; mso-ansi-language: VI; mso-fareast-language: EN-US; mso-bidi-language: AR-SA;\">2. Hướng dẫn lắp thẻ SIM: Vui lòng tắt đồng hồ trước khi lắp thẻ SIM, mở khay SIM đặt thẻ SIM vào khe SIM chip hướng lên trên, đặt khay SIM vào đồng hồ, sau đó bật đồng hồ.</span>",
+      "isDelete": 0,
+      "status": 1,
+      "questionNumber": 1,
+      "createdTime2": 1724399797652,
+      "type": null
+    },
+    {
+      "id": {
+        "entityType": "QUESTIONS",
+        "id": "ba210110-6139-11ef-a190-f5d93fbd3189"
+      },
+      "createdTime": 1724408603553,
+      "tenantId": null,
+      "topicId": "3b2b5913-d6eb-4af4-b7af-df9045731b45",
+      "topicName": "Tài khoản",
+      "question": "Tài khoản quản trị là gì? Làm cách nào để thay đổi quyền quản trị?",
+      "answerContent": "<span lang=\"VI\" style=\"font-size: 12.5pt; line-height: 107%; font-family: 'Times New Roman',serif; mso-ascii-theme-font: major-latin; mso-fareast-font-family: Arial; mso-fareast-theme-font: minor-latin; mso-hansi-theme-font: major-latin; mso-bidi-theme-font: major-latin; mso-ansi-language: VI; mso-fareast-language: EN-US; mso-bidi-language: AR-SA;\">Tài khoản đầu tiên kết nối với đồng hồ được mặc định là tài khoản quản trị. Đồng hồ chỉ có một quản trị viên có quyền cao nhất và có quyền truy cập vào tất cả các chức năng của APP. Các tài khoản khác (người theo dõi) chỉ có thể truy cập một số chức năng. Nếu bạn cần thay thế quản trị viên khác thì quản trị viên ban đầu đăng nhập vào APP để hủy liên kết đồng hồ và quản trị viên mới liên kết.</span>",
+      "isDelete": 0,
+      "status": 1,
+      "questionNumber": 1,
+      "createdTime2": 1724408603553,
+      "type": null
+    },
+    {
+      "id": {
+        "entityType": "QUESTIONS",
+        "id": "2fcc87e0-b798-11ef-b8c4-23e388b5062b"
+      },
+      "createdTime": 1733904973662,
+      "tenantId": null,
+      "topicId": "3b2b5913-d6eb-4af4-b7af-df9045731b45",
+      "topicName": "Tài khoản",
+      "question": "Làm cách nào để sửa đổi số điện thoại của đồng hồ?",
+      "answerContent": "<span lang=\"VI\" style=\"font-size: 12.5pt; line-height: 107%; font-family: 'Times New Roman',serif; mso-ascii-theme-font: major-latin; mso-fareast-font-family: Arial; mso-fareast-theme-font: minor-latin; mso-hansi-theme-font: major-latin; mso-bidi-theme-font: major-latin; mso-ansi-language: VI; mso-fareast-language: EN-US; mso-bidi-language: AR-SA;\">Khách hàng chỉ cần lắp SIM khác vào đồng hồ sau đó khởi động lại đồng hồ, số điện thoại đồng hồ tự động cập nhật lại sau khi đồng hồ được khởi động lại.</span>",
+      "isDelete": 0,
+      "status": 1,
+      "questionNumber": 2,
+      "createdTime2": 1733904973662,
+      "type": null
+    },
+    {
+      "id": {
+        "entityType": "QUESTIONS",
+        "id": "0bb95360-88ad-11f0-bc26-93f4488af957"
+      },
+      "createdTime": 1756893725590,
+      "tenantId": null,
+      "topicId": "be555d40-86db-11ef-8b1c-d90fcca2f6cc",
+      "topicName": "Thiết bị",
+      "question": "Tôi có thể tìm lại đồng hồ khi bị mất không?",
+      "answerContent": "<span lang=\"VI\" style=\"font-size: 12.5pt; line-height: 107%; font-family: 'Times New Roman',serif; mso-ascii-theme-font: major-latin; mso-fareast-font-family: Arial; mso-fareast-theme-font: minor-latin; mso-hansi-theme-font: major-latin; mso-bidi-theme-font: major-latin; mso-ansi-language: VI; mso-fareast-language: EN-US; mso-bidi-language: AR-SA;\">Có, tính năng tìm kiếm đồng hồ hiện tại giúp người dùng dễ dàng tìm kiếm đồng hồ trong trường hợp bị mất. Lúc này, sau khi kích hoạt tính năng tìm kiếm đồng hồ, người dùng sẽ nhận được vị trí và đồng thời đồng hồ sẽ phát chuông tìm kiếm.<br /></span><em><span lang=\"VI\" style=\"font-size: 12.5pt; line-height: 107%; font-family: 'Times New Roman',serif; mso-ascii-theme-font: major-latin; mso-fareast-font-family: Arial; mso-fareast-theme-font: minor-latin; mso-hansi-theme-font: major-latin; mso-bidi-theme-font: major-latin; mso-ansi-language: VI; mso-fareast-language: EN-US; mso-bidi-language: AR-SA;\"><strong>Lưu ý</strong>: Trạng thái này đồng hồ phải còn trạng thái online.</span></em>",
+      "isDelete": 0,
+      "status": 1,
+      "questionNumber": 2,
+      "createdTime2": 1756893725590,
+      "type": null
+    },
+    {
+      "id": {
+        "entityType": "QUESTIONS",
+        "id": "78d25200-88ab-11f0-9861-778825ad3d49"
+      },
+      "createdTime": 1756893049632,
+      "tenantId": null,
+      "topicId": "6f457b56-75f7-4dc6-8f95-2d90c8ca8754",
+      "topicName": "Thiết bị",
+      "question": "Làm thế nào để ngắt/bỏ theo dõi thiết bị?",
+      "answerContent": "<span lang=\"VI\" style=\"font-size: 12.5pt; line-height: 107%; font-family: 'Times New Roman',serif; mso-ascii-theme-font: major-latin; mso-fareast-font-family: Arial; mso-fareast-theme-font: minor-latin; mso-hansi-theme-font: major-latin; mso-bidi-theme-font: major-latin; mso-ansi-language: VI; mso-fareast-language: EN-US; mso-bidi-language: AR-SA;\">Các bước thao tác: Đăng nhập vào APP – Mở cài đặt – Chọn ngắt kết nối, nhấp để hủy liên kết (hủy theo dõi).</span>",
+      "isDelete": 0,
+      "status": 1,
+      "questionNumber": 2,
+      "createdTime2": 1756893049632,
+      "type": null
+    },
+    {
+      "id": {
+        "entityType": "QUESTIONS",
+        "id": "ab647cc0-88ab-11f0-baea-9999be33ff2f"
+      },
+      "createdTime": 1756893134476,
+      "tenantId": null,
+      "topicId": "6f457b56-75f7-4dc6-8f95-2d90c8ca8754",
+      "topicName": "Thiết bị",
+      "question": "Làm cách nào để đặt lại đồng hồ trở về cài đặt gốc?",
+      "answerContent": "<span lang=\"VI\" style=\"font-size: 12.5pt; line-height: 107%; font-family: 'Times New Roman',serif; mso-ascii-theme-font: major-latin; mso-fareast-font-family: Arial; mso-fareast-theme-font: minor-latin; mso-hansi-theme-font: major-latin; mso-bidi-theme-font: major-latin; mso-ansi-language: VI; mso-fareast-language: EN-US; mso-bidi-language: AR-SA;\">Trên giao diện chính của đồng hồ, nhấn nút nguồn 5 lần liên tiếp, trượt để chọn “Khôi phục cài đặt gốc” hoặc trong Cài đặt của đồng hồ.<br /></span><em><span lang=\"VI\" style=\"font-size: 12.5pt; line-height: 107%; font-family: 'Times New Roman',serif; mso-ascii-theme-font: major-latin; mso-fareast-font-family: Arial; mso-fareast-theme-font: minor-latin; mso-hansi-theme-font: major-latin; mso-bidi-theme-font: major-latin; mso-ansi-language: VI; mso-fareast-language: EN-US; mso-bidi-language: AR-SA;\"><strong>Lưu ý:</strong> Khôi phục cài đặt gốc là xoá thông tin trên đồng hồ, sau khi khởi động lại đồng hồ sẽ tự đồng bộ lại các thông tin cần thiết.</span></em>",
+      "isDelete": 0,
+      "status": 1,
+      "questionNumber": 3,
+      "createdTime2": 1756893134476,
+      "type": null
+    },
+    {
+      "id": {
+        "entityType": "QUESTIONS",
+        "id": "56190c80-88ac-11f0-baea-9999be33ff2f"
+      },
+      "createdTime": 1756893420872,
+      "tenantId": null,
+      "topicId": "6f457b56-75f7-4dc6-8f95-2d90c8ca8754",
+      "topicName": "Thiết bị",
+      "question": "Làm cách nào để thay đổi thời gian/múi giờ/ngôn ngữ của đồng hồ?",
+      "answerContent": "<span lang=\"VI\" style=\"font-size: 12.5pt; line-height: 107%; font-family: 'Times New Roman',serif; mso-ascii-theme-font: major-latin; mso-fareast-font-family: Arial; mso-fareast-theme-font: minor-latin; mso-hansi-theme-font: major-latin; mso-bidi-theme-font: major-latin; mso-ansi-language: VI; mso-fareast-language: EN-US; mso-bidi-language: AR-SA;\">1. Đối với múi giờ/thời gian: Đồng hồ của bạn cần được kết nối với Internet. Mở cài đặt trên đồng hồ, chọn Ngày và giờ - Múi giờ, nhấp vào múi giờ chính xác và chọn Lưu để hoàn tất cài đặt.<br /></span>2. <span lang=\"VI\" style=\"font-size: 12.5pt; line-height: 107%; font-family: 'Times New Roman',serif; mso-ascii-theme-font: major-latin; mso-fareast-font-family: Arial; mso-fareast-theme-font: minor-latin; mso-hansi-theme-font: major-latin; mso-bidi-theme-font: major-latin; mso-ansi-language: VI; mso-fareast-language: EN-US; mso-bidi-language: AR-SA;\">Ngôn ngữ của đồng hồ được xác định bởi thẻ SIM được lắp vào đồng hồ lần đầu tiên. Nếu bạn muốn chuyển sang ngôn ngữ khác, vui lòng tham khảo “Cài đặt” của đồng hồ.<br /><em><span lang=\"VI\" style=\"font-size: 12.5pt; line-height: 107%;\"><strong>Lưu ý</strong>: Một số mẫu đồng hồ sẽ được nhấp chọn khi SIM được lắp vào đồng hồ lần đầu tiên.</span></em><br /></span>",
+      "isDelete": 0,
+      "status": 1,
+      "questionNumber": 4,
+      "createdTime2": 1756893420872,
+      "type": null
+    },
+    {
+      "id": {
+        "entityType": "QUESTIONS",
+        "id": "a128e650-88ac-11f0-9861-778825ad3d49"
+      },
+      "createdTime": 1756893546805,
+      "tenantId": null,
+      "topicId": "6f457b56-75f7-4dc6-8f95-2d90c8ca8754",
+      "topicName": "Thiết bị",
+      "question": "Làm cách nào để chặn cuộc gọi từ người lạ?",
+      "answerContent": "<span lang=\"VI\" style=\"font-size: 12.5pt; line-height: 107%; font-family: 'Times New Roman',serif; mso-ascii-theme-font: major-latin; mso-fareast-font-family: Arial; mso-fareast-theme-font: minor-latin; mso-hansi-theme-font: major-latin; mso-bidi-theme-font: major-latin; mso-ansi-language: VI; mso-fareast-language: EN-US; mso-bidi-language: AR-SA;\">Đồng hồ và điện thoại di động của bạn phải trực tuyến, sau đó vui lòng đăng nhập vào APP và chọn “Cài đặt” – Cài đặ cuộc gọi –  Bật/Tắt “Cho phép nhận cuộc gọi từ người lạ”</span>",
+      "isDelete": 0,
+      "status": 1,
+      "questionNumber": 5,
+      "createdTime2": 1756893546805,
+      "type": null
+    },
+    {
+      "id": {
+        "entityType": "QUESTIONS",
+        "id": "b62c14a0-88ac-11f0-a6fd-2332b3bcab3c"
+      },
+      "createdTime": 1756893582058,
+      "tenantId": null,
+      "topicId": "6f457b56-75f7-4dc6-8f95-2d90c8ca8754",
+      "topicName": "Thiết bị",
+      "question": "Tại sao đồng hồ không thể trả lời cuộc gọi?",
+      "answerContent": "1. <span lang=\"VI\" style=\"font-size: 12.5pt; line-height: 107%; font-family: 'Times New Roman',serif; mso-ascii-theme-font: major-latin; mso-fareast-font-family: Arial; mso-fareast-theme-font: minor-latin; mso-hansi-theme-font: major-latin; mso-bidi-theme-font: major-latin; mso-ansi-language: VI; mso-fareast-language: EN-US; mso-bidi-language: AR-SA;\">Kiểm tra xem có cài đặt chức năng “Cho phép nhận cuộc gọi từ người lạ” trên ứng dụng không? Nếu tắt chức năng này, đồng hồ sẽ tự từ chối trả lời số không có trong danh bạ điện thoại của đồng hồ.<br />2. </span><span lang=\"VI\" style=\"font-size: 12.5pt; line-height: 107%; font-family: 'Times New Roman',serif; mso-ascii-theme-font: major-latin; mso-fareast-font-family: Arial; mso-fareast-theme-font: minor-latin; mso-hansi-theme-font: major-latin; mso-bidi-theme-font: major-latin; mso-ansi-language: VI; mso-fareast-language: EN-US; mso-bidi-language: AR-SA;\">Trong thời gian thiết lập chế độ Lớp học đồng hồ từ chối tất cả các cuộc gọi. </span>",
+      "isDelete": 0,
+      "status": 1,
+      "questionNumber": 6,
+      "createdTime2": 1756893582058,
+      "type": null
+    },
+    {
+      "id": {
+        "entityType": "QUESTIONS",
+        "id": "2425c460-88ad-11f0-8714-59ed7c88518b"
+      },
+      "createdTime": 1756893766566,
+      "tenantId": null,
+      "topicId": "6f457b56-75f7-4dc6-8f95-2d90c8ca8754",
+      "topicName": "Thiết bị",
+      "question": "Đồng hồ chống nước ở mức độ nào?",
+      "answerContent": "<span lang=\"VI\" style=\"font-size: 12.5pt; line-height: 107%; font-family: 'Times New Roman',serif; mso-ascii-theme-font: major-latin; mso-fareast-font-family: Arial; mso-fareast-theme-font: minor-latin; mso-hansi-theme-font: major-latin; mso-bidi-theme-font: major-latin; mso-ansi-language: VI; mso-fareast-language: EN-US; mso-bidi-language: AR-SA;\">Khả năng chống nước hiện tại của đồng hồ đảm bảo đồng hồ có thể sử dụng được khi trẻ đi mưa hoặc rửa tay nhưng cũng cần hạn chế. Không hỗ trợ chống nước khi trẻ đi bơi hoặc đi tắm. </span>",
+      "isDelete": 0,
+      "status": 1,
+      "questionNumber": 7,
+      "createdTime2": 1756893766566,
+      "type": null
+    },
+    {
+      "id": {
+        "entityType": "QUESTIONS",
+        "id": "ee7bc7c0-88ab-11f0-bc26-93f4488af957"
+      },
+      "createdTime": 1756893247036,
+      "tenantId": null,
+      "topicId": "32454b62-7a17-4e6e-8448-b2a8a15269c9",
+      "topicName": "Ứng dụng",
+      "question": "Làm cách nào để đặt lại mật khẩu?",
+      "answerContent": "<span lang=\"VI\" style=\"font-size: 12.5pt; line-height: 107%; font-family: 'Times New Roman',serif; mso-ascii-theme-font: major-latin; mso-fareast-font-family: Arial; mso-fareast-theme-font: minor-latin; mso-hansi-theme-font: major-latin; mso-bidi-theme-font: major-latin; mso-ansi-language: VI; mso-fareast-language: EN-US; mso-bidi-language: AR-SA;\">Nhấp vào “Quên mật khẩu” trên trang đăng nhập tài khoản hoặc thay đổi trong mục thông tin tài khoản và làm theo hướng dẫn.</span>",
+      "isDelete": 0,
+      "status": 1,
+      "questionNumber": 1,
+      "createdTime2": 1756893247036,
+      "type": null
+    },
+    {
+      "id": {
+        "entityType": "QUESTIONS",
+        "id": "5668e4c0-88ad-11f0-a6fd-2332b3bcab3c"
+      },
+      "createdTime": 1756893850892,
+      "tenantId": null,
+      "topicId": "32454b62-7a17-4e6e-8448-b2a8a15269c9",
+      "topicName": "Ứng dụng",
+      "question": "Một đồng hồ thì được quản lý bao nhiêu tài khoản và thêm được bao nhiên số điện thoại vào danh bạ?",
+      "answerContent": "<span lang=\"VI\" style=\"font-size: 12.5pt; line-height: 107%; font-family: 'Times New Roman',serif; mso-ascii-theme-font: major-latin; mso-fareast-font-family: Arial; mso-fareast-theme-font: minor-latin; mso-hansi-theme-font: major-latin; mso-bidi-theme-font: major-latin; mso-ansi-language: VI; mso-fareast-language: EN-US; mso-bidi-language: AR-SA;\">Một đồng hồ sẽ được quản lý bởi tối đa 10 tài khoản, và có thể thêm tối đa 30 số điện thoại vào danh bạ của đồng hồ đối với mẫu MyKID LITE V2 và tối đa 50 số điện thoại vào danh bạ đồng hồ đối với mẫu MyKID Pro.</span>",
+      "isDelete": 0,
+      "status": 1,
+      "questionNumber": 2,
+      "createdTime2": 1756893850892,
+      "type": null
+    }
+  ],
+  "totalPages": 1,
+  "totalElements": 15,
+  "hasNext": false
+}

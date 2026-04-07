@@ -34,16 +34,17 @@
             activeIframe.src = src;
         }
 
-        current = Math.max(0, Math.min(index, total - 1));
+        // Quay vòng
+        current = ((index % total) + total) % total;
         track.style.transform = 'translateX(-' + (current * 100) + '%)';
 
         // Cập nhật dots
         const dots = dotsEl.querySelectorAll('.gallery-dot');
         dots.forEach((dot, i) => dot.classList.toggle('active', i === current));
 
-        // Cập nhật nút mũi tên
-        btnPrev.disabled = current === 0;
-        btnNext.disabled = current === total - 1;
+        // Nút luôn bật (không disable vì quay vòng)
+        btnPrev.disabled = false;
+        btnNext.disabled = false;
     }
 
     /* ── Arrow buttons ────────────────────────────────────────── */

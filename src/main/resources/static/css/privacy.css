@@ -36,6 +36,57 @@
 .privacy-footer-note i { color: var(--red); }
 .privacy-footer-note a { color: var(--blue); font-weight: 600; text-decoration: underline; }
 
+/* Copyright bar */
+.policy-copyright-bar {
+    text-align: center;
+    padding: 20px 0 16px;
+    margin-top: 40px;
+    border-top: 1px solid var(--gray-200);
+    font-size: 0.88rem;
+    font-weight: 600;
+    color: var(--navy);
+    letter-spacing: 0.3px;
+}
+
+/* Full policy text block */
+.policy-full-text {
+    margin-top: 0;
+    padding: 32px 40px;
+    background: var(--gray-50);
+    border: 1px solid var(--gray-200);
+    border-radius: var(--radius);
+}
+
+.policy-full-text .content-box { display: block; }
+
+.policy-full-text h4 {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--navy);
+    margin-bottom: 20px;
+}
+
+.policy-full-text .n-title {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--navy);
+    margin-bottom: 16px;
+}
+
+.policy-full-text p {
+    font-size: 0.88rem;
+    line-height: 1.78;
+    color: var(--text);
+    margin-bottom: 6px;
+}
+
+.policy-full-text p span[style] { color: var(--text) !important; }
+
+.policy-full-text strong { color: var(--navy); }
+
 /* ── Responsive ─────────────────────────────────────────────── */
 @media (max-width: 1100px) { .privacy-grid { grid-template-columns: repeat(2, 1fr); } }
-@media (max-width: 480px)  { .privacy-grid { grid-template-columns: 1fr; } }
+@media (max-width: 480px)  {
+    .privacy-grid { grid-template-columns: 1fr; }
+    .policy-full-text { padding: 20px 16px; }
+}

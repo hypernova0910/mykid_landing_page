@@ -30,10 +30,7 @@
 }
 .guide-tab i { font-size: 0.9rem; }
 .guide-tab:hover { color: var(--blue); }
-.guide-tab.active {
-    color: var(--blue);
-    border-bottom-color: var(--blue);
-}
+.guide-tab.active { color: var(--blue); border-bottom-color: var(--blue); }
 
 /* ── Panels ─────────────────────────────────────────────────── */
 .guide-panel { display: none; }
@@ -95,10 +92,67 @@
     flex-shrink: 0;
 }
 
-/* ── FAQ (Câu hỏi thường gặp panel) ────────────────────────── */
+/* ── FAQ layout ─────────────────────────────────────────────── */
+.faq-layout {
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    gap: 28px;
+    align-items: start;
+}
+
+/* ── Topic sidebar ──────────────────────────────────────────── */
+.faq-topics {
+    background: var(--gray-50);
+    border: 1px solid var(--gray-200);
+    border-radius: var(--radius);
+    overflow: hidden;
+    position: sticky;
+    top: 80px;
+}
+
+.faq-topic-btn {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    padding: 13px 18px;
+    border: none;
+    border-left: 3px solid transparent;
+    background: none;
+    cursor: pointer;
+    font-size: 0.86rem;
+    font-weight: 500;
+    color: var(--text-muted);
+    text-align: left;
+    transition: all var(--ease);
+    line-height: 1.35;
+}
+.faq-topic-btn + .faq-topic-btn { border-top: 1px solid var(--gray-200); }
+.faq-topic-btn:hover { background: var(--white); color: var(--text); }
+.faq-topic-btn.active {
+    background: var(--white);
+    border-left-color: var(--blue);
+    color: var(--blue);
+    font-weight: 700;
+}
+
+.faq-topic-count {
+    margin-left: auto;
+    background: var(--gray-200);
+    color: var(--text-muted);
+    font-size: 0.72rem;
+    font-weight: 700;
+    padding: 2px 7px;
+    border-radius: 20px;
+    flex-shrink: 0;
+}
+.faq-topic-btn.active .faq-topic-count {
+    background: rgba(0,101,195,0.12);
+    color: var(--blue);
+}
+
+/* ── FAQ accordion ──────────────────────────────────────────── */
 .faq-list {
-    max-width: 720px;
-    margin: 0 auto;
     display: flex;
     flex-direction: column;
     gap: 10px;
@@ -118,15 +172,16 @@
     align-items: center;
     justify-content: space-between;
     gap: 16px;
-    padding: 18px 22px;
+    padding: 16px 20px;
     background: var(--gray-50);
     border: none;
     cursor: pointer;
     text-align: left;
-    font-size: 0.92rem;
+    font-size: 0.9rem;
     font-weight: 600;
     color: var(--navy);
     transition: background var(--ease);
+    line-height: 1.45;
 }
 .faq-question:hover { background: var(--white); }
 .faq-item.open .faq-question { background: var(--white); color: var(--blue); }
@@ -143,25 +198,41 @@
     max-height: 0;
     overflow: hidden;
     transition: max-height 0.35s ease, padding 0.35s ease;
-    padding: 0 22px;
+    padding: 0 20px;
     background: var(--white);
 }
-.faq-item.open .faq-answer {
-    max-height: 200px;
-    padding: 0 22px 18px;
-}
-.faq-answer p {
+.faq-item.open .faq-answer { max-height: 400px; padding: 4px 20px 18px; }
+
+.faq-answer p, .faq-answer div {
     font-size: 0.875rem;
     color: var(--text-muted);
-    line-height: 1.7;
+    line-height: 1.75;
     margin: 0;
-    padding-top: 4px;
 }
-.faq-answer p strong { color: var(--text); }
+.faq-answer strong, .faq-answer b { color: var(--text); }
+.faq-answer em { color: var(--text-muted); font-style: italic; }
+
+.faq-loading {
+    text-align: center;
+    color: var(--text-muted);
+    padding: 40px;
+    font-size: 0.9rem;
+}
 
 /* ── Responsive ─────────────────────────────────────────────── */
-@media (max-width: 600px) {
+@media (max-width: 768px) {
     .guide-tab { padding: 12px 16px; font-size: 0.83rem; }
+    .faq-layout { grid-template-columns: 1fr; }
+    .faq-topics { position: static; display: flex; overflow-x: auto; border-radius: var(--radius); }
+    .faq-topic-btn {
+        white-space: nowrap;
+        border-left: none;
+        border-bottom: 3px solid transparent;
+        padding: 10px 16px;
+    }
+    .faq-topic-btn + .faq-topic-btn { border-top: none; border-left: 1px solid var(--gray-200); }
+    .faq-topic-btn.active { border-left-color: transparent; border-bottom-color: var(--blue); }
+    .faq-topic-count { display: none; }
     .guide-resource-card { flex-wrap: wrap; }
     .guide-resource-action { width: 100%; justify-content: flex-end; }
 }

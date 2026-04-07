@@ -7,37 +7,14 @@
         <div class="section-header">
             <span class="section-tag">Pháp lý</span>
             <h2 class="section-title">Chính sách bảo mật</h2>
-            <p class="section-sub">Chúng tôi cam kết bảo vệ thông tin cá nhân và dữ liệu của trẻ em theo quy định pháp luật Việt Nam</p>
         </div>
 
-        <div class="privacy-grid">
-            <div class="privacy-card">
-                <div class="priv-icon"><i class="fas fa-user-shield"></i></div>
-                <h3>Thu thập dữ liệu</h3>
-                <p>Chỉ thu thập thông tin cần thiết để cung cấp dịch vụ: vị trí GPS, thông tin tài khoản và lịch sử liên lạc.</p>
-            </div>
-            <div class="privacy-card">
-                <div class="priv-icon"><i class="fas fa-database"></i></div>
-                <h3>Lưu trữ &amp; Bảo mật</h3>
-                <p>Dữ liệu được mã hóa AES-256 và lưu trữ trên máy chủ an toàn đặt tại Việt Nam, không chia sẻ với bên thứ ba.</p>
-            </div>
-            <div class="privacy-card">
-                <div class="priv-icon"><i class="fas fa-child"></i></div>
-                <h3>Bảo vệ trẻ em</h3>
-                <p>Tuân thủ nghiêm ngặt quy định bảo vệ thông tin trẻ em. Cha mẹ có toàn quyền kiểm soát dữ liệu của bé.</p>
-            </div>
-            <div class="privacy-card">
-                <div class="priv-icon"><i class="fas fa-trash-restore-alt"></i></div>
-                <h3>Quyền của người dùng</h3>
-                <p>Người dùng có thể truy cập, chỉnh sửa hoặc yêu cầu xóa toàn bộ dữ liệu cá nhân bất kỳ lúc nào.</p>
-            </div>
+        <th:block th:insert="~{fragments/policy-content :: policy-content}"></th:block>
+
+        <div class="policy-copyright-bar">
+            Copyright &copy; 2026 MyKiD. All Rights Reserved.
         </div>
 
-        <div class="privacy-footer-note">
-            <i class="fas fa-file-pdf"></i>
-            Để xem đầy đủ chính sách bảo mật, vui lòng
-            <a href="#">tải tài liệu PDF tại đây</a>.
-        </div>
     </div>
 </section>
 
